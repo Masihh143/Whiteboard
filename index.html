@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        
+        *{
+            margin: none;
+        }
+        .writing{
+            width: 99vw;
+            height: 90vh;
+            border: 1px black solid;
+        }
+        body{
+            /* display: flex; */
+            align-items: center;
+            justify-content: center;
+        }
+        .center{
+            /* display: flex; */
+            flex-direction: column;
+            gap: 5px;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        /* canvas{
+            border: 1px red solid;
+        } */
+    </style>
+</head>
+<body>
+    <div class="center">
+        <button class="pen tool">Pencil</button>
+        <button class="eraser tool">Earser</button>
+        <button class="clear tool">Clear</button>
+        <input type="color" class="clr">
+        <input type="range" class="range" min="1" max="10" value="3">
+    </div>
+    
+    <div class="writing">
+        <canvas class="writing"></canvas>
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
